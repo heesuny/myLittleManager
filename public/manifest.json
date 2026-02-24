@@ -1,0 +1,22 @@
+{
+  "name": "다둥이 비서 - My Little Manager",
+  "short_name": "다둥이 비서",
+  "description": "학교/학원 공지를 AI가 5남매별 준비물과 일정으로 정리해 주는 앱",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f0ff",
+  "theme_color": "#7c3aed",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
